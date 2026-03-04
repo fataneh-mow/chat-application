@@ -14,7 +14,8 @@ const io = new Server(server, { // attach socket to the serever
 io.on("connection", (socket) => { // behaviour of the scoket as it is connected or disconnected, io = input/output
     console.log("socket connected");
 
-    // sending the chat event of a client to all connected sockets and servers: this. basiclly means if we also have 5 connected devices all of them can have the message sent by one of them
+    // sending the chat event of a client to all connected sockets and servers: this. 
+    // basiclly means if we also have 5 connected devices all of them can have the message sent by one of them
     socket.on("chat", chat => {
         io.emit("chat", chat)
     })
