@@ -7,15 +7,15 @@ const ChatBox = ({chats, messageHandler}) => {
         return (
             <div className="bg-white w-1/2 border border-gray-400 my-2 rounded-2xl shadow-md mx-2">
                 <div className="flex items-center gap-3 my-2">
-                    <img 
-                        src={avatar} alt="" 
-                        className="rounded-full w-11 h-10 mx-1"
-                    />
-                    <p>
-                        <strong>{username}</strong>
-                    </p>
-                    <p>{message}</p>
-            </div>
+                        <img 
+                            src={avatar} alt="" 
+                            className="rounded-full w-11 h-10 mx-1"
+                        />
+                        <p>
+                            <strong>{username}</strong>
+                        </p>
+                        <p>{message}</p>
+                </div>
             </div>
             
         )
